@@ -10,8 +10,8 @@ brew install --cask martingryner/tap/diff-anything-cli
 diff-anything --version
 ```
 
-The `brew trust` step is required by Homebrew 7 for third-party casks. It trusts
-only this cask. On older Homebrew versions without that command, skip the step.
+This cask requires Homebrew 7 or later. Run `brew update` first if `brew trust`
+is unavailable. The trust step allows Homebrew to load only this third-party cask.
 
 The cask downloads the developer's signed, notarized universal installer. It
 supports Apple silicon and Intel on macOS 13 or later and asks for an
